@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartela - Bingo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/sorteador.css">
+</head>
+<body>
+    <div class="title-container">
+        <h1 class="luckiest-guy">SORTEADOR</h1>
+        <p>Comece um novo jogo... e gire!</p>
+    </div>
+
+    <div class="buttons-container">
+        <button class="button" id="sortear">Sortear</button>
+    </div>
+    
+    <div class="number-container">
+        <div class="number">?</div>
+    </div>
+    
+    <div class="past-numbers">
+        <p style="font-weight: bold;">Números passados:</p>
+        <p style="font-size: 2rem; font-weight: bold;" id="past-numbers"></p>
+    </div>
+
+    <div class="buttons-container">
+        <button class="button" id="iniciar-jogo">Novo jogo</button>
+    </div>
+    <script src="./scripts/sorteador.js"></script>
+</body>
+</html>
