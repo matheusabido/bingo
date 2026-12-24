@@ -51,8 +51,11 @@
       if (numberContainerDiv.children.length === 1) {
         numberContainerDiv.children[0].style.top = "1rem";
         if (pastNumbersElement.innerText) {
-          pastNumbersElement.innerText =
-            pastNumbersElement.innerText + ", " + numberContainerDiv.innerText;
+          const numbers = pastNumbersElement.innerText.split(",");
+          numbers.push(numberContainerDiv.children[0].innerText);
+          pastNumbersElement.innerText = numbers
+            .sort((a, b) => Number(a) - Number(b))
+            .join(", ");
         } else {
           pastNumbersElement.innerText = numberContainerDiv.innerText;
         }
